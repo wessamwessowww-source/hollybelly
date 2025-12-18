@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holybelly Libya - Strategic Launch Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #fcfbf7;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+        .playfair { font-family: 'Playfair Display', serif; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2069');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .nav-glass {
+            background: rgba(252, 251, 247, 0.9);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+        }
+
+        .border-elegant { border-color: #e5e2d9; }
+        
+        .arabic-light { font-weight: 300; }
+        .arabic-medium { font-weight: 500; }
+        
+        p { line-height: 1.8; font-weight: 300; }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            right: -9px;
+            top: 0;
+            width: 18px;
+            height: 18px;
+            background: #1a1a1a;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 nav-glass border-b border-elegant py-5 px-8 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter playfair">HOLYBELLY <span class="text-[10px] font-light block -mt-1 tracking-[0.3em] uppercase opacity-70">Libya Strategy</span></div>
+        <div class="hidden lg:flex gap-8 text-[10px] uppercase tracking-[0.2em] font-semibold opacity-80">
+            <a href="#market" class="hover:opacity-40 transition-opacity">تحليل السوق</a>
+            <a href="#pillars" class="hover:opacity-40 transition-opacity">الأعمدة الإستراتيجية</a>
+            <a href="#roadmap" class="hover:opacity-40 transition-opacity">خارطة الطريق</a>
+            <a href="#marketing" class="hover:opacity-40 transition-opacity">التكتيكات</a>
+            <a href="#product" class="hover:opacity-40 transition-opacity">المنتج البطل</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="h-screen hero-gradient flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-5xl">
+            <p class="uppercase tracking-[0.6em] mb-6 text-[10px] font-light opacity-80 italic">The Launch of an International Legacy</p>
+            <h1 class="text-6xl md:text-9xl playfair mb-10 italic">Redefining Excellence</h1>
+            <p class="text-lg md:text-2xl font-light opacity-90 max-w-3xl mx-auto leading-relaxed arabic-light">
+                إستراتيجية التوسع الشاملة لعلامة <b>Holybelly</b> في السوق الليبي. دمج الخبرة العالمية بالذوق المحلي الرفيع.
+            </p>
+            <div class="mt-16 flex flex-col md:flex-row gap-6 justify-center">
+                <a href="#roadmap" class="bg-white text-black px-10 py-4 uppercase tracking-[0.3em] text-[10px] font-bold hover:bg-transparent hover:text-white border border-white transition-all duration-500">خارطة الطريق</a>
+                <a href="#market" class="border border-white/30 px-10 py-4 uppercase tracking-[0.3em] text-[10px] hover:bg-white hover:text-black transition-all duration-500 backdrop-blur-sm">لماذا ليبيا الآن؟</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Gap Analysis -->
+    <section id="market" class="py-32 px-8 max-w-7xl mx-auto reveal">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <span class="text-[10px] uppercase tracking-[0.4em] text-gray-400 mb-4 block italic">The Market Gap</span>
+                <h2 class="text-4xl md:text-5xl playfair mb-8 italic">سد الفجوة في السوق الليبي</h2>
+                <p class="text-gray-600 mb-6 arabic-light">
+                    يفتقر السوق الحالي في ليبيا (خاصة في بنغازي وطرابلس) إلى وجهة تجمع بين <b>"الهدوء البصري"</b> وتعدد الوجبات بجودة قارية ثابتة. 
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-4 items-start">
+                        <div class="w-2 h-2 bg-black mt-3 flex-shrink-0"></div>
+                        <p class="text-sm text-gray-500 italic"><b class="text-black">المنافسة الحالية:</b> تركز إما على المطبخ الشرقي التقليدي أو صخب الحلويات السريعة.</p>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="w-2 h-2 bg-black mt-3 flex-shrink-0"></div>
+                        <p class="text-sm text-gray-500 italic"><b class="text-black">فرصة Holybelly:</b> التموضع كـ "ثالث مكان" (The Third Place) - المنزل، العمل، ثم هولي بيلي.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white p-8 border border-elegant shadow-sm text-center">
+                    <h4 class="text-3xl playfair mb-2">92'</h4>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-400">Heritage</p>
+                </div>
+                <div class="bg-white p-8 border border-elegant shadow-sm text-center">
+                    <h4 class="text-3xl playfair mb-2">Clean</h4>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-400">Aesthetics</p>
+                </div>
+                <div class="bg-[#1a1a1a] text-white p-8 shadow-sm text-center col-span-2">
+                    <h4 class="text-3xl playfair mb-2 italic">Premium</h4>
+                    <p class="text-[10px] uppercase tracking-widest opacity-60">Market Positioning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars of Strategy -->
+    <section id="pillars" class="py-32 bg-white border-y border-elegant px-8 reveal">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="text-4xl md:text-5xl playfair italic mb-6">الأعمدة الإستراتيجية</h2>
+                <div class="w-24 h-[1px] bg-black mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-4 gap-12 text-right">
+                <div>
+                    <h3 class="font-bold text-lg mb-4 arabic-medium uppercase tracking-tighter">01. النوستالجيا</h3>
+                    <p class="text-xs text-gray-500 leading-7">استغلال تاريخ 1992 لزرع الثقة الفورية. نحن لا نجرب في الزبون، نحن ننقل له خبرة عقود.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4 arabic-medium uppercase tracking-tighter">02. الجو القاري</h3>
+                    <p class="text-xs text-gray-500 leading-7">خلق تجربة حسية (موسيقى، رائحة، إضاءة) تشعر الزبون بأنه في عاصمة أوروبية.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4 arabic-medium uppercase tracking-tighter">03. النظافة المطلقة</h3>
+                    <p class="text-xs text-gray-500 leading-7">ليست نظافة المكان فقط، بل "النظافة البصرية" في التصميم وتقديم الأطباق (Minimalist Plating).</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4 arabic-medium uppercase tracking-tighter">04. الحصرية</h3>
+                    <p class="text-xs text-gray-500 leading-7">تقديم منتجات فريدة مثل "البانوتزو" التي تخلق ميزة تنافسية لا يمكن تقليدها بسهولة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Launch Roadmap (Detailed) -->
+    <section id="roadmap" class="py-32 px-8 max-w-6xl mx-auto">
+        <div class="mb-20 text-right">
+            <span class="text-[10px] uppercase tracking-[0.4em] text-gray-400 mb-2 block">The Execution Plan</span>
+            <h2 class="text-5xl playfair italic">خارطة طريق الإطلاق</h2>
+        </div>
+
+        <div class="relative border-r border-elegant pr-12 space-y-20">
+            <!-- Phase 1 -->
+            <div class="timeline-item relative reveal">
+                <div class="flex flex-col md:flex-row justify-between items-start gap-6">
+                    <div class="md:w-1/3">
+                        <h4 class="text-xl font-bold playfair">WEEKS 1 - 2</h4>
+                        <p class="text-[10px] uppercase tracking-widest text-gray-400 font-bold">Mystery & Teasing</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h5 class="text-lg font-bold mb-4 arabic-medium text-black/80">حملة "العد التنازلي المجهول"</h5>
+                        <ul class="text-sm text-gray-500 space-y-3 arabic-light">
+                            <li>• فيديوهات 5 ثوانٍ تركز على "خامات" المكان (رخام، نحاس، عجين).</li>
+                            <li>• شعار وحيد: "شيء مقدس قادم لبنغازي".</li>
+                            <li>• تفعيل الهاشتاق الخاص: <span class="font-mono text-black">#HolybellyLibya</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="timeline-item relative reveal">
+                <div class="flex flex-col md:flex-row justify-between items-start gap-6">
+                    <div class="md:w-1/3">
+                        <h4 class="text-xl font-bold playfair">WEEK 3</h4>
+                        <p class="text-[10px] uppercase tracking-widest text-gray-400 font-bold">The Benghazi Premiere</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h5 class="text-lg font-bold mb-4 arabic-medium text-black/80">الافتتاح في مول الماسة</h5>
+                        <ul class="text-sm text-gray-500 space-y-3 arabic-light">
+                            <li>• حدث دعوة خاص (VVIP) للمؤثرين الرواد في مجال الأناقة واللايف ستايل.</li>
+                            <li>• "يوم التذوق المفتوح" لرواد المول (عشرة أصناف ميني من البانوتزو والقهوة).</li>
+                            <li>• إطلاق حملة الـ UGC: "شاركنا لحظتك المقدسة".</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="timeline-item relative reveal">
+                <div class="flex flex-col md:flex-row justify-between items-start gap-6">
+                    <div class="md:w-1/3">
+                        <h4 class="text-xl font-bold playfair">MONTH 2</h4>
+                        <p class="text-[10px] uppercase tracking-widest text-gray-400 font-bold">The Tripoli Bridge</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h5 class="text-lg font-bold mb-4 arabic-medium text-black/80">الامتداد للعاصمة</h5>
+                        <ul class="text-sm text-gray-500 space-y-3 arabic-light">
+                            <li>• حملة مقارنة: "بنغازي عاشت التجربة.. طرابلس، انتوا جاهزين؟".</li>
+                            <li>• استخدام محتوى الزبائن في بنغازي كـ "تأكيد اجتماعي" لجمهور العاصمة.</li>
+                            <li>• إطلاق متزامن للمنيو الحصري الخاص بطرابلس.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Tactics Section -->
+    <section id="marketing" class="py-32 bg-[#111] text-white px-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl playfair italic mb-16 text-center">تكتيكات الوصول الرقمي</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/5 border border-white/10 p-10 reveal">
+                    <h4 class="text-lg font-bold mb-6 italic playfair">UGC Strategy</h4>
+                    <p class="text-sm text-white/50 mb-6 arabic-light">نحن لا نطلب من الناس التصوير، نحن نصمم المكان ليكون "لا يمكن عدم تصويره".</p>
+                    <ul class="text-[11px] space-y-3 opacity-70 uppercase tracking-widest">
+                        <li>• Custom Lighting Zones</li>
+                        <li>• Branded Flat-lay Mats</li>
+                        <li>• Shareable Packaging</li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-10 reveal">
+                    <h4 class="text-lg font-bold mb-6 italic playfair">Influencer Mix</h4>
+                    <p class="text-sm text-white/50 mb-6 arabic-light">الابتعاد عن "أكيلة المطاعم" والتركيز على "صُناع الجمال".</p>
+                    <ul class="text-[11px] space-y-3 opacity-70 uppercase tracking-widest">
+                        <li>• Fashion Stylists</li>
+                        <li>• Architects / Designers</li>
+                        <li>• Business Elites</li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-10 reveal">
+                    <h4 class="text-lg font-bold mb-6 italic playfair">Digital Aesthetics</h4>
+                    <p class="text-sm text-white/50 mb-6 arabic-light">تغذية بصرية مستمرة تتبع مدرسة الـ Minimalist في النشر.</p>
+                    <ul class="text-[11px] space-y-3 opacity-70 uppercase tracking-widest">
+                        <li>• Natural Tone Presets</li>
+                        <li>• Asymmetric Grids</li>
+                        <li>• Cinematic Reels</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Product Focus -->
+    <section id="product" class="py-32 px-8 reveal">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2">
+                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&q=80&w=1000" class="w-full h-[600px] object-cover grayscale hover:grayscale-0 transition-all duration-1000">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-[10px] uppercase tracking-[0.4em] text-gray-400 mb-4 block">The Differentiation</span>
+                <h2 class="text-5xl playfair italic mb-8">لماذا البانوتزو؟</h2>
+                <p class="text-gray-600 mb-8 arabic-light">
+                    البانوتزو هو سرّنا الصغير من إيطاليا. هو البديل الراقي للساندوتش العادي والبرجر الدسم. خفته ونظافة تقديمه تجعله الخيار الأول لزبون مول الماسة الذي يبحث عن الأناقة في كل شيء، حتى في طعامه.
+                </p>
+                <div class="space-y-4">
+                    <div class="p-6 bg-white border border-elegant">
+                        <h5 class="font-bold text-sm mb-2 uppercase tracking-widest">The Daily Ritual</h5>
+                        <p class="text-xs text-gray-500 arabic-light">مخبوز طازج، مكونات قارية، تقديم بلاتيني.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Mood -->
+    <section class="py-32 bg-[#f4f1ea] px-8 text-center reveal">
+        <h2 class="text-3xl playfair italic mb-16">التوجه البصري الموحد</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="h-64 bg-gray-200 bg-[url('https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&q=80&w=1000')] bg-cover"></div>
+            <div class="h-64 bg-gray-300 bg-[url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1000')] bg-cover"></div>
+            <div class="h-64 bg-gray-400 bg-[url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&q=80&w=1000')] bg-cover"></div>
+            <div class="h-64 bg-gray-500 bg-[url('https://images.unsplash.com/photo-1525610553991-2bede1a233e9?auto=format&fit=crop&q=80&w=1000')] bg-cover"></div>
+        </div>
+        <p class="mt-12 text-[10px] uppercase tracking-[0.5em] text-gray-500">Natural Lighting • High-Key Shadows • European Elegance</p>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer class="py-24 border-t border-elegant text-center bg-white px-8">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-3xl font-bold playfair mb-6 tracking-tighter">HOLYBELLY</div>
+            <p class="text-sm text-gray-500 arabic-light mb-12">
+                نحن لا نفتتح مطعماً، نحن نطلق ثقافة جديدة للجودة في ليبيا.
+            </p>
+            <div class="flex flex-wrap justify-center gap-10 text-[10px] uppercase tracking-[0.3em] font-bold opacity-30">
+                <span>Legacy Since 1992</span>
+                <span>•</span>
+                <span>Benghazi Launch</span>
+                <span>•</span>
+                <span>Tripoli Expansion</span>
+            </div>
+            <p class="mt-20 text-[9px] text-gray-300 uppercase tracking-[0.2em]">© 2025 Holybelly Libya Strategic Proposal • All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        const reveals = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            reveals.forEach(reveal => {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveal.getBoundingClientRect().top;
+                const elementVisible = 100;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    reveal.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+    </script>
+</body>
+</html>
